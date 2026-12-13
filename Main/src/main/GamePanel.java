@@ -22,7 +22,7 @@ public class GamePanel extends JPanel implements Runnable {
 
         pm = new PlayMgr();
     }
-    public void lauchGame(){
+    public void launchGame(){
         gameThread = new Thread(this);
         gameThread.start();
     }
