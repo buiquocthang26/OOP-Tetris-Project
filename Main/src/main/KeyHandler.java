@@ -10,7 +10,7 @@ public class KeyHandler implements KeyListener {
     public void keyPressed(KeyEvent e) { //only use this
         int code = e.getKeyCode();
 
-        if(code == KeyEvent.VK_SPACE){  //up
+        if(code == KeyEvent.VK_SPACE){  //up - cause the pausing rotate bug - this is not a bug, it's a feature
             upPressed = true;
         }
         if(code == KeyEvent.VK_UP){  //up
